@@ -31,6 +31,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line
 .zh-title{font-family:var(--serif-zh);font-weight:700;font-size:clamp(19px,3.4vw,26px);line-height:1.5;margin:0 0 30px;color:var(--teal-d)}
 .speaker{font-size:15.5px;margin:0 0 36px;line-height:1.6}
 .speaker small{display:block;color:var(--muted);font-size:13.5px;font-weight:300}
+.info{display:flex;flex-wrap:wrap;gap:14px 40px;margin:0 0 36px}
+.info div{font-size:16px;line-height:1.5;padding-left:14px;border-left:3px solid var(--apricot)}
+.info b{display:block;font-weight:500;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.info small{display:block;color:var(--muted);font-size:13.5px;font-weight:300}
 .btn{display:inline-block;background:var(--teal-d);color:#fff;font:500 17px var(--sans);letter-spacing:.06em;padding:15px 40px;border:0;border-radius:999px;cursor:pointer;text-decoration:none;transition:background .2s,transform .2s;box-shadow:0 10px 26px -12px rgba(61,128,122,.8)}
 .btn:hover{background:#316b66;transform:translateY(-1px)}
 .btn small{font-weight:300;margin-left:8px;opacity:.9}
@@ -92,6 +96,10 @@ footer{text-align:center;padding:0 24px 48px;font-size:13px;color:var(--muted);f
     <h1>Emotions: Friends or Enemies? — Practicing Emotional Awareness &amp; Coping</h1>
     <p class="zh-title" lang="zh-Hant">情緒是朋友還是敵人？－鍛鍊情緒覺察與因應能力</p>
     <p class="speaker">Speaker: Yi-Jie Chiou, Licensed Counseling Psychologist<small lang="zh-Hant">講師：邱怡潔心理師</small></p>
+    <div class="info">
+      <div><b>Date &amp; Time</b>Wednesday, December 23 · 15:20–17:00<small lang="zh-Hant">12月23日（三）15:20～17:00</small></div>
+      <div><b>Venue</b>M146<small lang="zh-Hant">地點：M146</small></div>
+    </div>
     <a class="btn" href="#register">Register Now<small lang="zh-Hant">立即報名</small></a>
   </div>
 </header>
@@ -173,7 +181,7 @@ footer{text-align:center;padding:0 24px 48px;font-size:13px;color:var(--muted);f
 
 <script>
 // ★ 部署 Google Apps Script 後，將「網頁應用程式網址」貼在這裡（見 Code.gs 開頭說明）
-const ENDPOINT = "https://script.google.com/macros/s/AKfycbxn-7S7KDHPUSnbb07Sc87jyMR78Aa_Uv8SCpMUnYxpcM_zWi53YibdbD3wAe52b_xu/exec";
+const ENDPOINT = "請貼上 Apps Script 網頁應用程式網址";
 
 const $ = id => document.getElementById(id);
 const form = $("f"), btn = $("submitBtn"), banner = $("banner");

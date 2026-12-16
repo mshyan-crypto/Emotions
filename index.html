@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emotions: Friends or Enemies? — Registration 活動報名</title>
+<meta name="description" content="Emotions: Friends or Enemies? — Practicing Emotional Awareness & Coping 情緒是朋友還是敵人？活動報名">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf5ec; --surface:#fffdf8; --ink:#2f4a4c; --muted:#6f8584;
+  --teal:#5fa39b; --teal-d:#3d807a; --mist:#b5d4cf; --blue:#9fc2cc;
+  --peach:#f1cdb0; --apricot:#e9b48f; --line:#e6dccb; --err:#b0564b;
+  --serif-en:"Lora",Georgia,serif;
+  --serif-zh:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.8;-webkit-font-smoothing:antialiased}
+.hero{position:relative;overflow:hidden;padding:clamp(56px,10vw,120px) 24px clamp(72px,11vw,130px);isolation:isolate;background:linear-gradient(180deg,#fbeedd 0%,var(--bg) 85%)}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);z-index:-2}
+.hero::before{width:560px;height:560px;left:-160px;top:-180px;background:radial-gradient(circle,var(--peach) 0%,rgba(241,205,176,0) 70%)}
+.hero::after{width:620px;height:620px;right:-200px;bottom:-280px;background:radial-gradient(circle,var(--mist) 0%,rgba(181,212,207,0) 70%)}
+.flow{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.6}
+.flow path{fill:none;stroke-width:1.2;stroke-linecap:round}
+.wrap{max-width:760px;margin:0 auto}
+.hero h1{font-family:var(--serif-en);font-weight:600;font-size:clamp(32px,6.4vw,54px);line-height:1.2;margin:0 0 18px;letter-spacing:.005em}
+.zh-title{font-family:var(--serif-zh);font-weight:700;font-size:clamp(19px,3.4vw,26px);line-height:1.5;margin:0 0 30px;color:var(--teal-d)}
+.speaker{font-size:15.5px;margin:0 0 36px;line-height:1.6}
+.speaker small{display:block;color:var(--muted);font-size:13.5px;font-weight:300}
+.btn{display:inline-block;background:var(--teal-d);color:#fff;font:500 17px var(--sans);letter-spacing:.06em;padding:15px 40px;border:0;border-radius:999px;cursor:pointer;text-decoration:none;transition:background .2s,transform .2s;box-shadow:0 10px 26px -12px rgba(61,128,122,.8)}
+.btn:hover{background:#316b66;transform:translateY(-1px)}
+.btn small{font-weight:300;margin-left:8px;opacity:.9}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(95,163,155,.45);outline-offset:2px}
+section{padding:0 24px}
+.intro{padding-top:64px;padding-bottom:24px}
+.block{margin-bottom:64px}
+.block .lead{font-family:var(--serif-en);font-size:clamp(18px,2.8vw,21px);line-height:1.8;margin:0 0 14px;max-width:32em}
+.block .zh{margin:0;max-width:34em;padding-left:18px;border-left:3px solid var(--apricot)}
+.block .zh p{font-size:16px;line-height:2;color:#5a7270;margin:0 0 .5em}
+.statement{font-family:var(--serif-en);font-weight:600;font-size:clamp(23px,4.2vw,32px);line-height:1.4;margin:0 0 16px;max-width:22em}
+.form-sec{padding-top:56px;padding-bottom:96px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,5vw,48px);box-shadow:0 30px 60px -40px rgba(150,100,60,.35);position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--apricot),var(--mist),var(--teal))}
+.panel h2{font-family:var(--serif-en);font-size:clamp(24px,4vw,29px);margin:0 0 4px;font-weight:600}
+.panel h2 span{font-family:var(--sans);font-weight:400;font-size:.62em;color:var(--muted);margin-left:8px}
+.panel .sub{color:var(--muted);font-size:14px;margin:0 0 30px;font-weight:300}
+.field{margin-bottom:26px}
+label,.lbl{display:block;font-weight:500;margin-bottom:8px;font-size:15.5px}
+label em,.lbl em{font-style:normal;font-weight:300;color:var(--muted);font-size:13.5px;margin-left:8px}
+.req{color:var(--err);margin-left:3px}
+input[type=text],textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid #d9d3c4;border-radius:12px;padding:13px 15px;transition:border-color .2s,box-shadow .2s}
+input[type=text]:focus,textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 4px rgba(95,163,155,.16)}
+textarea{min-height:100px;resize:vertical}
+.opts{display:grid;gap:10px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0}
+.opt span{display:block;padding:13px 16px;border:1px solid #d9d3c4;border-radius:12px;background:#fff;cursor:pointer;transition:all .2s;margin:0}
+.opt span b{font-weight:500}
+.opt span i{font-style:normal;font-weight:300;color:var(--muted);margin-left:8px;font-size:14px}
+.opt input:checked+span{border-color:var(--teal);background:#fdf1e6;box-shadow:inset 0 0 0 1px var(--teal)}
+.opt input:focus-visible+span{outline:3px solid rgba(95,163,155,.45);outline-offset:2px}
+.err{display:none;color:var(--err);font-size:13.5px;margin-top:7px}
+.invalid .err{display:block}
+.invalid input[type=text],.invalid textarea{border-color:var(--err)}
+.submit-row{margin-top:34px}
+.submit-row .btn{width:100%;font-size:18px;padding:17px}
+.submit-row .btn[disabled]{opacity:.6;cursor:wait;transform:none}
+.banner{display:none;margin-top:18px;padding:13px 16px;border-radius:12px;font-size:14.5px;background:#f8e4dc;color:#7c3a35}
+.success{display:none;text-align:center;padding:16px 0}
+.success .ring{width:68px;height:68px;border-radius:50%;margin:0 auto 22px;background:linear-gradient(135deg,var(--apricot),var(--teal));display:grid;place-items:center}
+.success h2{margin-bottom:12px}
+.success p{color:var(--muted);margin:0 0 6px}
+footer{text-align:center;padding:0 24px 48px;font-size:13px;color:var(--muted);font-weight:300}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="flow" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e9b48f"/><stop offset=".5" stop-color="#9fc2cc"/><stop offset="1" stop-color="#5fa39b"/></linearGradient></defs>
+    <path stroke="url(#g)" d="M-20 420 C 200 300, 360 520, 600 400 S 1000 260, 1220 360"/>
+    <path stroke="url(#g)" d="M-20 450 C 220 340, 380 540, 620 430 S 1000 300, 1220 400"/>
+    <path stroke="url(#g)" d="M-20 480 C 240 380, 400 560, 640 460 S 1000 340, 1220 440"/>
+    <path stroke="url(#g)" d="M-20 510 C 260 420, 420 580, 660 490 S 1000 380, 1220 480"/>
+  </svg>
+  <div class="wrap">
+    <h1>Emotions: Friends or Enemies? — Practicing Emotional Awareness &amp; Coping</h1>
+    <p class="zh-title" lang="zh-Hant">情緒是朋友還是敵人？－鍛鍊情緒覺察與因應能力</p>
+    <p class="speaker">Speaker: Yi-Jie Chiou, Licensed Counseling Psychologist<small lang="zh-Hant">講師：邱怡潔心理師</small></p>
+    <a class="btn" href="#register">Register Now<small lang="zh-Hant">立即報名</small></a>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+
+    <div class="block">
+      <p class="lead">Have you ever wished you could just switch off anxiety, frustration, or sadness? Or found yourself saying "I'm fine" when your inner world actually feels like a storm?</p>
+      <div class="zh" lang="zh-Hant">
+        <p>你是不是也曾覺得，焦慮、生氣、低落這些情緒很煩人，只想趕快把它們關掉？</p>
+        <p>每次被問「你還好嗎？」，明明心裡已經下起大雨，嘴上卻還是習慣性回一句「我沒事」？</p>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3 class="statement">Emotions aren't here to sabotage us—they are signals pointing to what matters most.</h3>
+      <div class="zh" lang="zh-Hant">
+        <p>其實，情緒從來不是來搗亂的敵人，而是提醒我們「內在需要被照顧」的訊號。</p>
+      </div>
+    </div>
+
+    <div class="block">
+      <p class="lead">This time, let's approach our emotions with gentleness and openness, turning them from "enemies" into "friends" in your daily life!</p>
+      <div class="zh" lang="zh-Hant">
+        <p>這次，讓我們試著用柔軟和開放的態度重新理解自己的情緒，讓他們從「敵人」變成在日常生活中的「盟友」！</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="form-sec" id="register">
+  <div class="wrap">
+    <div class="panel">
+      <div id="formView">
+        <h2>Registration<span lang="zh-Hant">活動報名</span></h2>
+        <p class="sub">Fields marked * are required. <span lang="zh-Hant">帶 * 為必填。</span></p>
+        <form id="f" novalidate autocomplete="off">
+          <div class="field" id="fn">
+            <label for="name">Name<em lang="zh-Hant">姓名</em><span class="req">*</span></label>
+            <input type="text" id="name" maxlength="40" autocomplete="name">
+            <div class="err">Please enter your name. <span lang="zh-Hant">請填寫姓名</span></div>
+          </div>
+          <div class="field" id="fs">
+            <label for="sid">Student ID<em lang="zh-Hant">學號</em><span class="req">*</span></label>
+            <input type="text" id="sid" maxlength="20" inputmode="text" autocapitalize="characters">
+            <div class="err">Please enter a valid Student ID (letters and numbers only). <span lang="zh-Hant">請填寫學號（僅限英文字母與數字）</span></div>
+          </div>
+          <div class="field" id="fd">
+            <div class="lbl" id="dl">Meal Preference<em lang="zh-Hant">餐飲葷素</em><span class="req">*</span></div>
+            <div class="opts" role="radiogroup" aria-labelledby="dl">
+              <div class="opt"><label><input type="radio" name="diet" value="葷食"><span><b>Non-vegetarian</b><i lang="zh-Hant">葷食</i></span></label></div>
+              <div class="opt"><label><input type="radio" name="diet" value="素食"><span><b>Vegetarian</b><i lang="zh-Hant">素食</i></span></label></div>
+            </div>
+            <div class="err">Please select a meal preference. <span lang="zh-Hant">請選擇餐飲葷素</span></div>
+          </div>
+          <div class="field">
+            <label for="note">Other Notes<em lang="zh-Hant">其他備註（選填）</em></label>
+            <textarea id="note" maxlength="300"></textarea>
+          </div>
+          <div class="submit-row">
+            <button type="submit" class="btn" id="submitBtn">Submit Registration</button>
+            <div class="banner" id="banner" role="alert"></div>
+          </div>
+        </form>
+      </div>
+      <div class="success" id="okView" role="status">
+        <div class="ring"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h2 id="okTitle">Registration Successful</h2>
+        <p id="okMsg">We have received your registration. We look forward to seeing you at the event.</p>
+        <p lang="zh-Hant" id="okZh" style="font-size:14.5px">報名成功！我們已收到你的報名資料，期待在活動中與你見面。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>Emotions: Friends or Enemies? · <span lang="zh-Hant">情緒是朋友還是敵人？</span></footer>
+
+<script>
+// ★ 部署 Google Apps Script 後，將「網頁應用程式網址」貼在這裡（見 Code.gs 開頭說明）
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbxn-7S7KDHPUSnbb07Sc87jyMR78Aa_Uv8SCpMUnYxpcM_zWi53YibdbD3wAe52b_xu/exec";
+
+const $ = id => document.getElementById(id);
+const form = $("f"), btn = $("submitBtn"), banner = $("banner");
+const T = (en, zh) => en + " " + zh;
+
+// 每次載入頁面產生唯一提交編號：同一份資料重複送出，後端只會收一次
+const submissionId = (crypto.randomUUID ? crypto.randomUUID() : Date.now() + "-" + Math.random().toString(36).slice(2));
+let sending = false;
+
+document.querySelectorAll('input[name=diet]').forEach(r => r.addEventListener("change", () => validate(false)));
+
+function setInvalid(id, bad){ $(id).classList.toggle("invalid", bad); }
+function validate(focus){
+  const name = $("name").value.trim(), sid = $("sid").value.trim();
+  const diet = form.diet.value;
+  const bad = [];
+  if (!name) bad.push(["fn","name"]);
+  if (!/^[A-Za-z0-9]{3,20}$/.test(sid)) bad.push(["fs","sid"]);
+  if (!diet) bad.push(["fd",null]);
+  ["fn","fs","fd"].forEach(id => setInvalid(id, bad.some(b => b[0] === id)));
+  if (bad.length && focus){ const t = bad[0][1]; (t ? $(t) : document.querySelector('input[name=diet]')).focus(); }
+  return !bad.length;
+}
+["name","sid"].forEach(id => $(id).addEventListener("input", () => { if ($(id).closest(".invalid")) validate(false); }));
+
+function showError(msg){ banner.textContent = msg; banner.style.display = "block"; }
+function showDone(dup){
+  if (dup){
+    $("okTitle").textContent = "You Are Already Registered";
+    $("okMsg").textContent = "This Student ID is already on the list. No need to register again.";
+    $("okZh").textContent = "你已完成報名。此學號已在名單中，無需重複報名。";
+  }
+  $("formView").style.display = "none"; $("okView").style.display = "block";
+  $("register").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (sending) return;                       // 防止連點
+  banner.style.display = "none";
+  if (!validate(true)) return;
+  if (!/^https:\/\//.test(ENDPOINT)){ showError(T("The registration system is not set up yet. Please contact the organizer.","報名系統尚未設定完成，請聯絡活動承辦單位。")); return; }
+  sending = true; btn.disabled = true; btn.textContent = "Submitting… 送出中…";
+  const payload = {
+    id: submissionId,
+    name: $("name").value.trim(),
+    sid: $("sid").value.trim().toUpperCase(),
+    diet: form.diet.value,
+    note: $("note").value.trim()
+  };
+  try{
+    const res = await fetch(ENDPOINT, { method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(payload) });
+    const r = await res.json();
+    if (r.ok) showDone(r.duplicate);
+    else throw new Error(r.error || "failed");
+  }catch(err){
+    sending = false; btn.disabled = false; btn.textContent = "Submit Registration";
+    showError(T("Submission failed. Please check your connection and press Submit again (you will not be registered twice).","送出失敗，請檢查網路後再按一次送出（不會重複報名）。"));
+  }
+});
+</script>
+</body>
+</html>
